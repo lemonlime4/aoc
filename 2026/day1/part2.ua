@@ -1,4 +1,4 @@
-&fras"day1/test.txt"
+&fras"2026/day1/input.txt"
 ⊜⋕⊸≠@\n
 ⍆
 °▽
